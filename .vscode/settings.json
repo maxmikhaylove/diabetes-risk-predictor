@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "/Users/msmikhaylov/diabetes-risk-predictor/.venv/bin/python",
+  "python.terminal.activateEnvironment": true
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+venv/
+.DS_Store
+*.pkl
+*.joblib
+*.h5
+model/__pycache__/
